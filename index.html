@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HiCin - IstriKu Tiga TakdirKu Gila S2</title>
+    <title>Video Player</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,12 +11,10 @@
     <div class="video-container">
         <video autoplay loop muted playsinline width="100%">
             <source src="https://file.hopo.dev/common/circle-loading-animation-with-dot-icon-circle-loading-bar-animation-video.mp4" type="video/mp4">
-             Browser Anda tidak mendukung tag video HTML5.
+            Browser Anda tidak mendukung tag video HTML5.
         </video>
     </div>
 
-    <script src="https://pl28322175.effectivegatecpm.com/c4/85/75/c485752904176c3678e3aaf8c5c211e9.js"></script>
-    <script src="https://pl28322174.effectivegatecpm.com/21/6e/7f/216e7f0dca586547702761350e5ff4f2.js"></script>
     <script>
       atOptions = {
         'key': '8349e2911b26d6dec7133c8560312390',
@@ -27,6 +25,24 @@
       };
     </script>
     <script src="https://www.highperformanceformat.com/8349e2911b26d6dec7133c8560312390/invoke.js"></script>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        let rawTitle = "";
+        for (const [key, value] of urlParams.entries()) {
+            if (value) {
+                rawTitle = value;
+                break;
+            }
+        }
+
+        if (rawTitle) {
+            let cleanTitle = rawTitle.replace(/\.[^/.]+$/, "");
+            cleanTitle = cleanTitle.replace(/[-_]/g, ' ');
+
+            document.title = cleanTitle;
+        }
+    </script>
 
 </body>
 </html>
